@@ -1,6 +1,7 @@
 
 from abc import ABC, abstractmethod
 
+
 class Item(ABC):
 
     def __init__(self, title, author):
@@ -27,4 +28,3 @@ class Item(ABC):
             and self.title == other.title
             and self.author == other.author
         )
-

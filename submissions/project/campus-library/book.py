@@ -1,7 +1,5 @@
-
-
-
 from item import Item
+
 
 class Book(Item):
 
@@ -35,5 +33,3 @@ class Book(Item):
 
     def __repr__(self):
         return f"Book({self.title!r}, {self.author!r}, {self.available})"
-
-
