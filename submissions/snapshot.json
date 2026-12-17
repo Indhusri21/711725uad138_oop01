@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:40:14Z",
+  "generated_at": "2026-12-17T08:48:32Z",
   "installation_id": "06752e7c-ed36-4172-be6e-0252b0a3b5c0",
   "integrity_flags": [],
-  "log_head_hash": "54d6aa55d74008ce5b7a4cfea6d228b9882f63671306774190015afdd93f70ac",
-  "log_head_seq": 52,
-  "previous_commit": "b7e92996c8c2340649a7a3a67809e1dec034c263",
-  "previous_snapshot_hash": "2d7291e0aadd927ba127b760ff7f5d724a7cf06f66ab2c21e0f1cb52f1688896",
+  "log_head_hash": "a30ba028f5b6b2b25a46b40dfe7d14dca66dc0168ed1dd4a0f05b2a387c6d056",
+  "log_head_seq": 54,
+  "previous_commit": "c6f3e7424d7c3f31b702d299113e9d83d4e8fbb8",
+  "previous_snapshot_hash": "80f5f88c2b65ef2d1f4d16f8ca5289efb0193503d546673e4de0a8348e9028d3",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "f5d595a7-e1b5-415d-9451-ec2c925d2d23",
+  "snapshot_id": "19a336c9-2775-4cd8-b4f8-eaaa7221f971",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -358,9 +358,12 @@
           },
           {
             "activity_id": "m3-mixin",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-order-mro",
@@ -373,7 +376,7 @@
           },
           {
             "activity_id": "m3-payroll",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -423,7 +426,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m3-inheritance"
@@ -735,7 +738,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 215
+    "xp_total": 221
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -746,6 +749,7 @@
     "work/m2-encapsulation/m2-safe-account.py",
     "work/m2-encapsulation/m2-temperature.py",
     "work/m3-inheritance/m3-fix-super.py",
+    "work/m3-inheritance/m3-mixin.py",
     "work/m3-inheritance/m3-payroll.py"
   ]
 }
